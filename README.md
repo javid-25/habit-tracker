@@ -163,4 +163,4 @@ GitHub: https://github.com/javid-25
 
 ---
 
-*Built with React.js to practice frontend development, state management, and application deployment.*
+*Built with React.js as frontend development, state management, and application deployment.*
