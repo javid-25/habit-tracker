@@ -46,7 +46,7 @@ function Login() {
           Welcome Back!
         </h1>
 
-        <p className="text-slate-500 mb-6">
+        <p className="text-slate-800 mb-6">
           Continue tracking your daily habits.
         </p>
 
@@ -81,7 +81,7 @@ function Login() {
 
         </form>
 
-        <p className="text-center mt-6 text-slate-600">
+        <p className="text-center mt-6 text-slate-800">
           Don't have an account?{" "}
           <Link to="/register" className="text-indigo-600 font-semibold">
             Register

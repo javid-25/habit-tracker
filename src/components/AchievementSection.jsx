@@ -25,7 +25,7 @@ function AchievementSection({ unlocked }) {
           Achievements 🏆
         </h3>
 
-        <p className="text-sm text-slate-500 mt-1">
+        <p className="text-sm text-slate-700 mt-1">
           Celebrate your progress and milestones.
         </p>
       </div>
@@ -95,7 +95,7 @@ function AchievementSection({ unlocked }) {
 
       </div>
 
-      <p className="text-sm text-slate-500 mt-5">
+      <p className="text-sm text-slate-800 mt-5">
         {unlocked.length} / {achievementsList.length} achievements unlocked
       </p>
 

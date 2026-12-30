@@ -28,7 +28,7 @@ function Navbar() {
 
       <div className="flex items-center gap-2 sm:gap-4 min-w-0">
 
-        <span className="hidden sm:block text-xs sm:text-sm text-slate-600 truncate max-w-40 lg:max-w-none">
+        <span className="hidden sm:block text-xs sm:text-sm text-slate-800 truncate max-w-40 lg:max-w-none">
           Hi, {username}
         </span>
 

@@ -312,7 +312,7 @@ function Dashboard() {
                                 Welcome back, {username}! 👋
                             </h2>
 
-                            <p className="text-slate-500 mt-2">
+                            <p className="text-slate-700 mt-2">
                                 Small steps every day create big results.
                             </p>
 
@@ -354,7 +354,7 @@ function Dashboard() {
 
                                         <div>
 
-                                            <p className="text-slate-500 text-sm">
+                                            <p className="text-slate-800 text-sm">
                                                 {stat.title}
                                             </p>
 
@@ -395,7 +395,7 @@ function Dashboard() {
                                     Today's Progress
                                 </h3>
 
-                                <p className="text-sm text-slate-500 mt-1">
+                                <p className="text-sm text-slate-700 mt-1">
                                     Keep going. You're doing great!
                                 </p>
 
@@ -424,7 +424,7 @@ function Dashboard() {
                         </div>
 
 
-                        <p className="text-sm text-slate-500 mt-3">
+                        <p className="text-sm text-slate-800 mt-3">
 
                             {completedCount} of {totalHabits} habits completed today.
 
@@ -446,7 +446,7 @@ function Dashboard() {
                                 My Daily Habits
                             </h3>
 
-                            <p className="text-slate-500 text-sm mt-1">
+                            <p className="text-slate-700 text-sm mt-1">
                                 Complete your habits and build your streaks.
                             </p>
 

@@ -57,7 +57,7 @@ function HabitHistory({ habits, records, userId }) {
           Habit History
         </h3>
 
-        <p className="text-sm text-slate-500 mt-1">
+        <p className="text-sm text-slate-700 mt-1">
           Your daily habit completion history for the last seven days.
         </p>
 

@@ -77,7 +77,7 @@ function WeeklyProgress({ habits, records, userId }) {
             Weekly Progress
           </h3>
 
-          <p className="text-sm text-slate-500 mt-1">
+          <p className="text-sm text-slate-700 mt-1">
             Your habit completion over the last seven days.
           </p>
         </div>

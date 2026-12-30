@@ -96,7 +96,7 @@ function AddHabit({ isOpen, onClose, editData }) {
             value={name}
             onChange={(e) => setName(e.target.value)}
             maxLength={60}
-            className="w-full border border-slate-300 rounded-lg p-3 mb-5 outline-none focus:ring-2 focus:ring-indigo-500"
+            className="w-full border font-semibold border-slate-700 rounded-lg p-3 mb-5 outline-none focus:ring-2 focus:ring-indigo-500"
             autoFocus
           />
 
